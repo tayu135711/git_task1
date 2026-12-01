@@ -14,9 +14,39 @@ Git の練習として作った、ゲーム「くうたび」の紹介ページ�
 | git tag -a | v1.0 の目印を付けた |
 | git log --oneline --graph | 履歴の枝分かれを確認した |
 
-##　ブランチ
+## ブランチ
 
 ブランチは feature/color、feature/profile、feature/update-info の3本を作ってマージしました。
+
+## コンフリクトの解消
+
+### どこで、何が衝突したか
+
+`style.css` の `body` の背景色（`background`）の1行で、コンフリクトが起きました。
+もとの色は `#f0f4ff` でしたが、同じ行を2つのブランチで別々に変更しました。
+
+| ブランチ | 変更後の背景色 | コミット |
+|---|---|---|
+| main | `#ffd6d6`（うすい赤） | Change bg to red |
+| feature/color | `#cce0ff`（うすい青） | Change bg to blue |
+
+同じ行を別々に変えたため、Git はどちらを残すか自動では決められず、`git merge feature/color` でコンフリクトになりました。
+
+### どう解消したか
+
+`style.css` に、次の印が入りました。
+
+```
+<<<<<<< HEAD
+  background: #ffd6d6;
+=======
+  background: #cce0ff;
+>>>>>>> feature/color
+```
+
+どちらの色にするかを考え、青（`#cce0ff`）を残すことにしました。
+そして `<<<<<<<` `=======` `>>>>>>>` の印と、赤の行を消しました。
+そのあと `git add` でステージングし、`git commit` でマージコミットを作って解消しました。
 
 ## 学んだこと
 

@@ -14,6 +14,10 @@ Git の練習として作った、ゲーム「くうたび」の紹介ページ�
 | git tag -a | v1.0 の目印を付けた |
 | git log --oneline --graph | 履歴の枝分かれを確認した |
 
+##　ブランチ
+
+ブランチは feature/color、feature/profile、feature/update-info の3本を作ってマージしました。
+
 ## 学んだこと
 
 Git は、コード量が増えても変更履歴を管理できるので便利だと分かりました。

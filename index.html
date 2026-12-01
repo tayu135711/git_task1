@@ -14,8 +14,10 @@
         <a href="profile.html">作者紹介</a>
         <a href="#about">ゲーム紹介</a>
         <a href="#features">特徴</a>
+        <a href="#nutrients">栄養と弱点</a>
         <a href="#info">ゲーム情報</a>
         <a href="#howto">遊び方</a>
+        <a href="#roadmap">今後の予定</a>
       </nav>
     </div>
   </header>
@@ -28,10 +30,20 @@
       <div class="product">
         <p class="tags"><span>RPG</span><span>ブラウザ</span><span>1人用</span></p>
         <h1>くうたび</h1>
-        <p class="catch">食べて、集めて、強くなる。ブラウザで遊べるRPG</p>
-        <p class="price">開発中</p>
+        <p class="catch">食べて、集めて、強くなる。<br>ブラウザで遊べるRPG</p>
+        <p class="price">開発中 <small>Ver. 1.0 紹介ページ公開</small></p>
         <a class="button" href="#about">ゲームの紹介を見る</a>
+        <a class="button button-sub" href="#roadmap">今後の予定を見る</a>
       </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="band-inner">
+      <div><strong>3</strong><span>つの遊びの柱</span></div>
+      <div><strong>5</strong><span>種類の栄養</span></div>
+      <div><strong>1</strong><span>人で気軽にプレイ</span></div>
+      <div><strong>0</strong><span>円・ブラウザですぐ</span></div>
     </div>
   </section>
 
@@ -46,18 +58,33 @@
       <h2>特徴</h2>
       <div class="cards">
         <div class="card">
+          <div class="icon">🍙</div>
           <h3>食べて強くなる</h3>
           <p>いろいろな食べ物をためて、総攻撃につなげます。</p>
         </div>
         <div class="card">
+          <div class="icon">🐾</div>
           <h3>仲間をつかまえる</h3>
           <p>モンスターをつかまえて、パーティーに加えられます。</p>
         </div>
         <div class="card">
+          <div class="icon">🎯</div>
           <h3>弱点をつく</h3>
           <p>敵ごとの弱点の栄養を見て、戦い方を考えます。</p>
         </div>
       </div>
+    </section>
+
+    <section id="nutrients">
+      <h2>栄養と弱点</h2>
+      <p class="lead">敵にはそれぞれ苦手な栄養があります。弱点をつくと大きなダメージ！</p>
+      <ul class="badges">
+        <li class="n-protein">タンパク質</li>
+        <li class="n-carb">炭水化物</li>
+        <li class="n-fat">脂質</li>
+        <li class="n-vitamin">ビタミン</li>
+        <li class="n-mineral">ミネラル</li>
+      </ul>
     </section>
 
     <section id="info">
@@ -67,6 +94,7 @@
         <div><dt>ジャンル</dt><dd>RPG</dd></div>
         <div><dt>対応環境</dt><dd>ブラウザ（PC）</dd></div>
         <div><dt>プレイ人数</dt><dd>1人</dd></div>
+        <div><dt>使用技術</dt><dd>Three.js</dd></div>
         <div><dt>公開状況</dt><dd>未公開</dd></div>
       </dl>
     </section>
@@ -79,9 +107,20 @@
         <li>「つかまえる」で、仲間を増やします。</li>
       </ol>
     </section>
+
+    <section id="roadmap">
+      <h2>今後の予定</h2>
+      <ol class="timeline">
+        <li class="done"><span class="when">完了</span><b>紹介ページを作る</b><p>Git で履歴を管理しながら、ミニサイトを作りました。</p></li>
+        <li><span class="when">次</span><b>仲間モンスターを増やす</b><p>つかまえられる種類を増やします。</p></li>
+        <li><span class="when">その次</span><b>ステージを追加する</b><p>新しい場所と、新しい敵を用意します。</p></li>
+        <li><span class="when">いつか</span><b>公開する</b><p>誰でも遊べる形で公開するのが目標です。</p></li>
+      </ol>
+    </section>
   </main>
 
   <footer>
+    <p><a href="#top">▲ ページの先頭へ</a></p>
     <p>&copy; 2026 くうたび</p>
   </footer>
 </body>

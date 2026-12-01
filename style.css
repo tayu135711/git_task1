@@ -181,3 +181,168 @@ footer {
   background: #333333;
   color: #ffffff;
 }
+
+/* ===== 追加: 豪華版 ===== */
+.hero {
+  background: linear-gradient(135deg, #fff1f2 0%, #f2f2f2 55%, #ffe3e6 100%);
+}
+.product h1 {
+  letter-spacing: 0.08em;
+  color: #e60012;
+}
+.price small {
+  display: block;
+  font-size: 13px;
+  font-weight: normal;
+  color: #666666;
+}
+.button {
+  transition: transform 0.15s, box-shadow 0.15s, background 0.15s;
+  box-shadow: 0 4px 12px rgba(230, 0, 18, 0.3);
+}
+.button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(230, 0, 18, 0.35);
+}
+.button-sub {
+  margin-top: 12px;
+  background: #ffffff;
+  color: #e60012;
+  border: 2px solid #e60012;
+  box-shadow: none;
+}
+.button-sub:hover {
+  background: #fff1f2;
+  box-shadow: none;
+}
+
+/* 数字の帯 */
+.band {
+  background: #333333;
+  color: #ffffff;
+}
+.band-inner {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px 24px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 16px;
+  text-align: center;
+}
+.band-inner strong {
+  display: block;
+  font-size: 36px;
+  color: #ff5a68;
+  line-height: 1.2;
+}
+.band-inner span {
+  font-size: 13px;
+}
+
+/* カード */
+.card {
+  transition: transform 0.2s, box-shadow 0.2s;
+  border-top: 4px solid #e60012;
+}
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
+}
+.icon {
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+
+/* 栄養バッジ */
+.lead {
+  text-align: center;
+}
+.badges {
+  list-style: none;
+  margin: 16px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+.badges li {
+  padding: 8px 20px;
+  border-radius: 999px;
+  color: #ffffff;
+  font-weight: bold;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+.n-protein { background: #e8505b; }
+.n-carb    { background: #e6a117; }
+.n-fat     { background: #8d6e63; }
+.n-vitamin { background: #43a047; }
+.n-mineral { background: #1e88e5; }
+
+/* 遊び方の番号 */
+.steps li {
+  margin-bottom: 8px;
+}
+.steps li::marker {
+  color: #e60012;
+  font-weight: bold;
+}
+
+/* タイムライン */
+.timeline {
+  list-style: none;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 0 0 0 24px;
+  border-left: 4px solid #dddddd;
+}
+.timeline li {
+  position: relative;
+  margin-bottom: 24px;
+  padding-left: 16px;
+}
+.timeline li::before {
+  content: "";
+  position: absolute;
+  left: -34px;
+  top: 6px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 4px solid #999999;
+}
+.timeline li.done::before {
+  background: #e60012;
+  border-color: #e60012;
+}
+.timeline .when {
+  display: inline-block;
+  margin-right: 8px;
+  padding: 0 10px;
+  border-radius: 999px;
+  background: #eeeeee;
+  font-size: 12px;
+  font-weight: bold;
+  color: #666666;
+}
+.timeline .done .when {
+  background: #e60012;
+  color: #ffffff;
+}
+.timeline p {
+  margin: 4px 0 0;
+  color: #666666;
+}
+
+/* フッター */
+footer a {
+  color: #ffffff;
+}
+
+@media (max-width: 600px) {
+  .product h1 { font-size: 32px; }
+  .site-header nav a { margin: 0 12px 0 0; }
+}
